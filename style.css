@@ -1,0 +1,66 @@
+*{
+	margin : 0;
+	padding : 0;
+	box-sizing : border-box;
+
+}
+
+body {
+	background-color: #17130f;
+	color: #e8dfcf;
+	font-family:Arial, sans-serif ;
+
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+	padding : 25px 6%;
+
+	border-bottom: 1px solid #514332;
+}
+
+header h2 {
+	font-size: 22px;
+	letter-spacing: 5px;
+	font-weight: normal;
+
+}
+
+.hero{
+	height: calc(100vh - 75px);
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	background-image: 
+		linear-gradient(
+		rgba(15,12,9,0.25),
+		rgba(15,12,9,0.55) 
+		)
+		url("assets/images/arrakis.jpg");
+	background-size: cover;
+	background-position:center ;
+
+}
+
+.hero-content {
+	text-align : center;
+	padding: 20px;
+
+}
+
+.eyebrow {
+	color : #d6b98c;
+	font-size: 11px;
+	letter-spacing:5px;
+	margin-bottom: 25px;
+
+}
+
+.hero h1 {
+	
+}
