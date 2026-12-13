@@ -8,7 +8,11 @@
 </head>
 
 <body>
+	<audio id="backgroundMusic" loop>
+    	<source src="assets/music/soundtrack.mp3" type="audio/mpeg">
+	</audio>
 	<header>
+		<button id="musicButton"> MUSIC: OFF</button>
 		<h2>DUNE</h2>
 
 		<nav>
@@ -42,7 +46,7 @@
 
 		<section class = "map-section" id="map">
 			<h2>THE KNOWN WORLD</h2>
-			<p>Explore the world of Arrakis</p>
+			<h3>Explore the world of Arrakis</h3>
 
 			
 			<div class = "arrakismap">
@@ -50,19 +54,46 @@
 					alt = "Map of Arrakis">
 			</div>
 
-			<p> credits to budulaj1963 on r/dune for the map</p>
+			<h3> credits to budulaj1963 on r/dune for the map</h3>
 		</section>
 
 		<section class = "archive-section" id = "archive">
-			<h2>Imperial Archive</h2>
-			<p>Discover Everything about Arrakis, the history, the people and the secrets</p>
+			<h2>THE IMPERIAL ARCHIVE</h2>
+			<h3>Discover Everything about Arrakis, the history, the people and the secrets</h3>
+			<div class = "paulandchani">
+				<img src = "assets/images/paul and chani.jpg">
+			</div>
+			<p>01. Arrakis — The Desert Planet
+				Arrakis is an extremely dry desert world covered in vast dunes and rocky landscapes. 
+				Despite its harsh conditions,
+ 				it is the only natural source of Spice Melange,
+ 				making it the most valuable planet in the Imperium.
+			</p>
 		</section>
 
 		<section class = "about-section" id = "about">
-			<h2>About this Project</h2>
+			<h2>ABOUT</h2>
+			<h3>everything about this project</h3>
 		</section>
 
 	</main>
+
+	<script>
+		const music = document.getElementById("backgroundMusic");
+		const button = document.getElementById("musicButton");
+
+		button.addEventListener("click", () => {
+
+			if (music.paused) {
+				music.play();
+				button.textContent = "MUSIC: ON";
+			} else {
+				music.pause();
+				button.textContent = "MUSIC: OFF";
+			}
+
+		});
+	</script>
 
 </body>
 </html>

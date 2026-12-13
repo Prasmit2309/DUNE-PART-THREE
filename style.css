@@ -112,31 +112,77 @@ header h2 {
 	background:linear-gradient(
 		to bottom,
 		#17130f 0%,
-		#64441e 50%
-		#9e5002 100%
+		#21190f 50%
+		#17130f 100%
 	)
 
 }
-.map-section h2 {
+.map-section h2,
+.about-section h2,
+.archive-section h2 {
 	font-size: 40px;
 	font-weight: normal;
 	letter-spacing: 6px;
 	color: #d6b98c;
 }
 
-.map-section p {
+.map-section h3,
+.about-section h3,
+.archive-section h3{
 	font-weight: bold;
 	margin-top: 21px;
 	color:#c9b99f;
 	font-size : 15px;
 }
 .arrakismap img {
-	justify-content: center;
 	margin-top: 35px;
 	width: 1500px;
 	height: auto;
 	display: block;
 	border-radius: 65px;
+
+
 }
+
+.paulandchani img {
+	margin-top: 35px;
+	width: 700px;
+	height:auto;
+	display:block;
+	border-radius: 35px;
+
+}
+
+.map-section p,
+.about-section p,
+.archive-section p {
+	margin-top: 50px;
+	font-size: 15px;
+	font-weight: normal;
+	letter-spacing: 2px;
+	color: #d6b98c;
+}
+
+#musicButton {
+    position: fixed;
+    bottom: 25px;
+    right: 35px;
+    z-index: 1000;
+
+    background: rgba(23, 19, 15, 0.85);
+    border: 1px solid #c5a477;
+    color: #d6b98c;
+
+    padding: 10px 18px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#musicButton:hover {
+    background: #c5a477;
+    color: #17130f;
+}
+
 
 
