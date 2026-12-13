@@ -144,23 +144,33 @@ header h2 {
 
 }
 
-.paulandchani img {
+.paulandchani img,
+.thefremen img,
+.sandworms img,
+.duneposter img {
 	margin-top: 35px;
 	width: 700px;
-	height:auto;
+	height: auto;
 	display:block;
 	border-radius: 35px;
 
 }
 
 .map-section p,
-.about-section p,
 .archive-section p {
 	margin-top: 50px;
 	font-size: 15px;
 	font-weight: normal;
 	letter-spacing: 2px;
 	color: #d6b98c;
+}
+.about-section p{
+	margin-top: 50px;
+	font-size: 15px;
+	font-weight: normal;
+	letter-spacing: 2px;
+	color: #d6b98c;
+	justify-content: center;
 }
 
 #musicButton {
