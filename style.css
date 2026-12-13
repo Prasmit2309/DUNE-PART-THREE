@@ -1,3 +1,7 @@
+html {
+	scroll-behavior: smooth;
+}
+
 *{
 	margin : 0;
 	padding : 0;
@@ -25,7 +29,7 @@ header {
 header h2 {
 	font-size: 22px;
 	letter-spacing: 5px;
-	font-weight: normal;
+	font-weight: bolder;
 
 }
 
@@ -38,9 +42,10 @@ header h2 {
 
 	background-image: 
 		linear-gradient(
-		rgba(15,12,9,0.25),
-		rgba(15,12,9,0.55) 
-		)
+		to bottom,
+		rgba(15,12,9,0.15) 78%,
+		#17130f 100% 
+		),
 		url("assets/images/arrakis.jpg");
 	background-size: cover;
 	background-position:center ;
@@ -55,12 +60,60 @@ header h2 {
 
 .eyebrow {
 	color : #d6b98c;
-	font-size: 11px;
+	font-size: 16px;
 	letter-spacing:5px;
 	margin-bottom: 25px;
 
 }
 
 .hero h1 {
-	
+	font-size: clamp(65px,10vw,115px);
+	font-weight: normal;
+	letter-spacing: 18px;
+	color: #eee3d1;
+
+
 }
+
+.subtitle {
+	font-size: 16px;
+	color:#d6b98c;
+	letter-spacing: 4px;
+	margin-top: 20px;
+}
+
+#enterButton {
+	margin-top: 35px;
+	border:1px;
+	border-radius:4px;
+	background:transparent;
+	color:#eee3d1;
+	letter-spacing: 3px;
+	font-size: 11px;
+
+	cursor: pointer;
+	transition: 0.35s;
+
+}
+
+#enterButton:hover {
+    background: #c5a477;
+    color: #514332;
+}
+
+.map {
+	min-height:100vh;
+	padding: 120px 10%;
+	display:flex;
+	letter-spacing:7px;
+	justify-content: center;
+	background-color:#17130f;
+
+}
+.atlas {
+	font-size: 40px;
+	font-weight: normal;
+	letter-spacing: 6px;
+}
+
+
